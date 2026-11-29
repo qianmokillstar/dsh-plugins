@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "date": "2026-11-29",
-  "harvestedAt": "2026-11-29T01:23:18.562Z",
+  "harvestedAt": "2026-11-29T13:38:49.346Z",
   "source": "npm registry search + registry documents + downloads API",
   "totals": {
-    "plugins": 175,
-    "bundles": 161,
-    "pool": 1066
+    "plugins": 179,
+    "bundles": 166,
+    "pool": 1063
   },
   "plugins": [
     {
@@ -20,10 +20,10 @@
     },
     {
       "name": "@ai-workbench/remote-agent",
-      "version": "0.8.31",
+      "version": "0.9.0-toolbridge.47",
       "license": null,
-      "weeklyDownloads": 437,
-      "publishTime": "2026-11-07T10:15:10.126Z",
+      "weeklyDownloads": 702,
+      "publishTime": "2026-11-29T07:02:15.006Z",
       "maintainer": null,
       "bundle": true
     },
@@ -31,7 +31,7 @@
       "name": "@aident-ai/cli",
       "version": "0.3.1",
       "license": "MIT",
-      "weeklyDownloads": 7107,
+      "weeklyDownloads": 6600,
       "publishTime": "2026-10-06T22:00:02.337Z",
       "maintainer": "aident-ai-66",
       "bundle": true
@@ -58,7 +58,7 @@
       "name": "@changfenhuang/dsh-genui",
       "version": "0.17.0",
       "license": "MIT",
-      "weeklyDownloads": 13661,
+      "weeklyDownloads": 13630,
       "publishTime": "2026-11-22T04:12:38.796Z",
       "maintainer": "changfenhuang",
       "bundle": true
@@ -101,20 +101,29 @@
     },
     {
       "name": "@ebony-vinyl/dsh-our-free-model",
-      "version": "2.8.5",
+      "version": "2.9.2",
       "license": "MIT",
-      "weeklyDownloads": 12392,
-      "publishTime": "2026-11-15T03:48:48.151Z",
+      "weeklyDownloads": 12752,
+      "publishTime": "2026-11-29T01:23:21.645Z",
       "maintainer": "ebony-vinyl",
       "bundle": true
     },
     {
       "name": "@eddyskywalker/dsh-chatgpt-subscription",
-      "version": "0.92.0",
+      "version": "0.94.1",
       "license": "MIT",
-      "weeklyDownloads": 6672,
-      "publishTime": "2026-11-28T17:44:33.390Z",
+      "weeklyDownloads": 7228,
+      "publishTime": "2026-11-29T13:30:26.060Z",
       "maintainer": "eddyskywalker",
+      "bundle": true
+    },
+    {
+      "name": "@elvisw/dsh-magic-context",
+      "version": "0.18.15",
+      "license": "MIT",
+      "weeklyDownloads": 6203,
+      "publishTime": "2026-11-29T08:31:40.497Z",
+      "maintainer": "elvisw",
       "bundle": true
     },
     {
@@ -157,7 +166,7 @@
       "name": "@jacksun1994/dsh-skill-hub",
       "version": "1.8.4",
       "license": null,
-      "weeklyDownloads": 7996,
+      "weeklyDownloads": 8385,
       "publishTime": "2026-11-26T09:41:20.167Z",
       "maintainer": null,
       "bundle": true
@@ -175,43 +184,52 @@
       "name": "@leiyi-works/dsh-auto-restart",
       "version": "0.3.37",
       "license": null,
-      "weeklyDownloads": 5426,
+      "weeklyDownloads": 1878,
       "publishTime": "2026-11-24T05:44:52.836Z",
       "maintainer": null,
       "bundle": true
     },
     {
       "name": "@leiyi-works/dsh-cloud-sync",
-      "version": "0.15.15",
+      "version": "0.15.17",
       "license": "MIT",
-      "weeklyDownloads": 15020,
-      "publishTime": "2026-11-28T13:39:22.983Z",
+      "weeklyDownloads": 10261,
+      "publishTime": "2026-11-29T04:09:54.333Z",
       "maintainer": "leiyi-works",
       "bundle": true
     },
     {
       "name": "@leiyi-works/dsh-keyrule",
       "version": "1.19.28",
-      "license": "MIT",
-      "weeklyDownloads": 7294,
+      "license": null,
+      "weeklyDownloads": 1040,
       "publishTime": "2026-11-21T06:25:54.530Z",
-      "maintainer": "leiyi-works",
+      "maintainer": null,
       "bundle": true
     },
     {
       "name": "@leiyi-works/dsh-session-tmpdir",
       "version": "0.12.21",
       "license": null,
-      "weeklyDownloads": 2257,
+      "weeklyDownloads": 918,
       "publishTime": "2026-11-21T06:26:55.048Z",
       "maintainer": null,
+      "bundle": true
+    },
+    {
+      "name": "@lemoncat7/dsh-partner",
+      "version": "2.29.2",
+      "license": "MIT",
+      "weeklyDownloads": 6557,
+      "publishTime": "2026-11-27T08:49:02.918Z",
+      "maintainer": "lemoncat7",
       "bundle": true
     },
     {
       "name": "@lincyaw/dsh",
       "version": "0.2.0-rc.138",
       "license": null,
-      "weeklyDownloads": 4930,
+      "weeklyDownloads": 4532,
       "publishTime": "2026-11-25T08:10:29.370Z",
       "maintainer": null,
       "bundle": true
@@ -220,17 +238,17 @@
       "name": "@liustack/modsearch",
       "version": "5.10.17",
       "license": "MIT",
-      "weeklyDownloads": 18540,
+      "weeklyDownloads": 18685,
       "publishTime": "2026-11-25T18:50:26.249Z",
       "maintainer": "liustack",
       "bundle": true
     },
     {
       "name": "@marsken/dsh-studio",
-      "version": "0.19.2",
+      "version": "0.19.4",
       "license": "Apache-2.0",
-      "weeklyDownloads": 22688,
-      "publishTime": "2026-11-28T01:45:46.547Z",
+      "weeklyDownloads": 17259,
+      "publishTime": "2026-11-29T11:36:04.079Z",
       "maintainer": "marsken",
       "bundle": true
     },
@@ -254,55 +272,55 @@
     },
     {
       "name": "@michengai/dsh-agency-agents",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "license": "Apache-2.0",
-      "weeklyDownloads": 9749,
-      "publishTime": "2026-11-26T16:16:36.172Z",
+      "weeklyDownloads": 9560,
+      "publishTime": "2026-11-29T12:44:47.826Z",
       "maintainer": "michengai",
       "bundle": true
     },
     {
       "name": "@michengai/dsh-archive-manager",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "license": "Apache-2.0",
-      "weeklyDownloads": 20493,
-      "publishTime": "2026-11-25T01:34:35.577Z",
+      "weeklyDownloads": 18730,
+      "publishTime": "2026-11-29T12:41:41.514Z",
       "maintainer": "michengai",
       "bundle": true
     },
     {
       "name": "@michengai/dsh-btw",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "license": null,
-      "weeklyDownloads": 4930,
-      "publishTime": "2026-11-24T08:51:49.124Z",
+      "weeklyDownloads": 4938,
+      "publishTime": "2026-11-29T09:27:38.453Z",
       "maintainer": null,
       "bundle": true
     },
     {
       "name": "@michengai/dsh-codex-ui",
-      "version": "2.4.9",
+      "version": "2.4.10",
       "license": "Apache-2.0",
-      "weeklyDownloads": 7630,
-      "publishTime": "2026-11-28T11:10:58.667Z",
+      "weeklyDownloads": 7856,
+      "publishTime": "2026-11-29T12:55:16.665Z",
       "maintainer": "michengai",
       "bundle": true
     },
     {
       "name": "@michengai/dsh-im-connect",
-      "version": "1.0.57",
+      "version": "1.0.58",
       "license": "Apache-2.0",
-      "weeklyDownloads": 9308,
-      "publishTime": "2026-11-25T15:06:24.514Z",
+      "weeklyDownloads": 8581,
+      "publishTime": "2026-11-29T12:18:15.558Z",
       "maintainer": "michengai",
       "bundle": true
     },
     {
       "name": "@michengai/dsh-skills-manager",
-      "version": "1.5.5",
+      "version": "1.5.6",
       "license": "Apache-2.0",
-      "weeklyDownloads": 23644,
-      "publishTime": "2026-11-24T11:36:29.930Z",
+      "weeklyDownloads": 21311,
+      "publishTime": "2026-11-29T09:26:57.839Z",
       "maintainer": "michengai",
       "bundle": true
     },
@@ -310,7 +328,7 @@
       "name": "@nanmicoder/dsh-agent-teams",
       "version": "0.1.31",
       "license": "MIT",
-      "weeklyDownloads": 11923,
+      "weeklyDownloads": 11252,
       "publishTime": "2026-11-18T17:49:41.108Z",
       "maintainer": "relakkes",
       "bundle": true
@@ -334,6 +352,15 @@
       "bundle": true
     },
     {
+      "name": "@qianhaoq/dsh-dota2ai",
+      "version": "0.2.62",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "weeklyDownloads": 6269,
+      "publishTime": "2026-11-29T13:14:46.922Z",
+      "maintainer": "qianhaoq",
+      "bundle": true
+    },
+    {
       "name": "@sagentlab/navarch-runtime",
       "version": "0.1.188",
       "license": "MIT",
@@ -346,7 +373,7 @@
       "name": "@suifei/dsh-ai-team",
       "version": "0.4.145",
       "license": null,
-      "weeklyDownloads": 2720,
+      "weeklyDownloads": 2340,
       "publishTime": "2026-11-26T19:47:39.409Z",
       "maintainer": null,
       "bundle": true
@@ -373,7 +400,7 @@
       "name": "@tt-a1i/archify-dsh",
       "version": "1.2.0",
       "license": "MIT",
-      "weeklyDownloads": 13466,
+      "weeklyDownloads": 13405,
       "publishTime": "2026-11-23T02:14:10.377Z",
       "maintainer": "tt-a1i",
       "bundle": true
@@ -391,7 +418,7 @@
       "name": "@xiangyixie/dsh-superagent",
       "version": "0.27.1",
       "license": null,
-      "weeklyDownloads": 1653,
+      "weeklyDownloads": 1618,
       "publishTime": "2026-11-27T09:51:20.433Z",
       "maintainer": null,
       "bundle": true
@@ -425,10 +452,10 @@
     },
     {
       "name": "awesome-dsh-plugin-feed",
-      "version": "0.20261128.6",
+      "version": "0.20261129.3",
       "license": "MIT",
       "weeklyDownloads": 9377,
-      "publishTime": "2026-11-28T22:52:16.881Z",
+      "publishTime": "2026-11-29T02:49:54.950Z",
       "maintainer": "bruc3van",
       "bundle": false
     },
@@ -436,7 +463,7 @@
       "name": "cc-safety-net",
       "version": "2.9.0",
       "license": "MIT",
-      "weeklyDownloads": 43848,
+      "weeklyDownloads": 44087,
       "publishTime": "2026-11-28T10:49:55.770Z",
       "maintainer": "kenryu",
       "bundle": true
@@ -463,7 +490,7 @@
       "name": "deep-view",
       "version": "0.1.2",
       "license": "Apache-2.0",
-      "weeklyDownloads": 24677,
+      "weeklyDownloads": 20610,
       "publishTime": "2026-11-05T06:16:48.223Z",
       "maintainer": "feizuu",
       "bundle": true
@@ -472,7 +499,7 @@
       "name": "ds-bot",
       "version": "0.4.2",
       "license": "Apache-2.0",
-      "weeklyDownloads": 15964,
+      "weeklyDownloads": 17542,
       "publishTime": "2026-11-28T05:36:22.656Z",
       "maintainer": "feizuu",
       "bundle": true
@@ -481,26 +508,26 @@
       "name": "ds-harness-remote",
       "version": "0.6.8",
       "license": "MIT",
-      "weeklyDownloads": 40611,
+      "weeklyDownloads": 37988,
       "publishTime": "2026-11-25T06:10:49.053Z",
       "maintainer": "liguobao",
       "bundle": true
     },
     {
       "name": "dsh-agent-compare",
-      "version": "3.3.1",
+      "version": "3.4.1",
       "license": "MIT",
-      "weeklyDownloads": 136030,
-      "publishTime": "2026-11-26T05:09:39.038Z",
+      "weeklyDownloads": 115282,
+      "publishTime": "2026-11-29T13:31:45.505Z",
       "maintainer": "qgauss",
       "bundle": true
     },
     {
       "name": "dsh-agent-memory-hub",
-      "version": "0.1.56",
+      "version": "0.1.57",
       "license": null,
-      "weeklyDownloads": 1998,
-      "publishTime": "2026-11-28T20:24:04.957Z",
+      "weeklyDownloads": 3459,
+      "publishTime": "2026-11-29T08:00:02.815Z",
       "maintainer": null,
       "bundle": true
     },
@@ -508,7 +535,7 @@
       "name": "dsh-agy-link",
       "version": "0.6.116",
       "license": "MIT",
-      "weeklyDownloads": 16555,
+      "weeklyDownloads": 16466,
       "publishTime": "2026-11-29T00:01:29.969Z",
       "maintainer": "zxasdfsky",
       "bundle": true
@@ -523,10 +550,19 @@
       "bundle": true
     },
     {
+      "name": "dsh-auto-memory",
+      "version": "1.11.0",
+      "license": "MIT",
+      "weeklyDownloads": 7955,
+      "publishTime": "2026-11-19T19:38:11.059Z",
+      "maintainer": "asktheway",
+      "bundle": true
+    },
+    {
       "name": "dsh-bash-terminal-ts",
       "version": "0.10.0",
       "license": "MIT",
-      "weeklyDownloads": 15191,
+      "weeklyDownloads": 16025,
       "publishTime": "2026-11-28T20:01:16.586Z",
       "maintainer": "drscrewdriver",
       "bundle": true
@@ -544,7 +580,7 @@
       "name": "dsh-boot-suite",
       "version": "2.16.17",
       "license": "MIT",
-      "weeklyDownloads": 8300,
+      "weeklyDownloads": 8507,
       "publishTime": "2026-11-28T13:27:39.238Z",
       "maintainer": "leerolling",
       "bundle": true
@@ -553,7 +589,7 @@
       "name": "dsh-bottom-info-bar",
       "version": "1.30.2",
       "license": "MIT",
-      "weeklyDownloads": 14334,
+      "weeklyDownloads": 17201,
       "publishTime": "2026-11-27T23:59:47.436Z",
       "maintainer": "songoao25",
       "bundle": true
@@ -562,7 +598,7 @@
       "name": "dsh-brief-sidebar",
       "version": "0.9.30",
       "license": "MIT",
-      "weeklyDownloads": 20975,
+      "weeklyDownloads": 21872,
       "publishTime": "2026-11-26T17:42:00.992Z",
       "maintainer": "drscrewdriver",
       "bundle": true
@@ -578,10 +614,10 @@
     },
     {
       "name": "dsh-cad-studio",
-      "version": "0.40.0",
+      "version": "0.42.0",
       "license": "MIT",
-      "weeklyDownloads": 9930,
-      "publishTime": "2026-11-27T11:02:43.259Z",
+      "weeklyDownloads": 12368,
+      "publishTime": "2026-11-29T06:20:48.268Z",
       "maintainer": "stofone",
       "bundle": true
     },
@@ -632,19 +668,19 @@
     },
     {
       "name": "dsh-composer-quill",
-      "version": "0.33.11",
+      "version": "0.33.14",
       "license": "MIT",
-      "weeklyDownloads": 9436,
-      "publishTime": "2026-11-28T17:25:05.955Z",
+      "weeklyDownloads": 7770,
+      "publishTime": "2026-11-29T09:16:18.962Z",
       "maintainer": "yugyq",
       "bundle": true
     },
     {
       "name": "dsh-computer-use-win",
-      "version": "0.6.4",
+      "version": "0.6.5",
       "license": "MIT",
-      "weeklyDownloads": 11380,
-      "publishTime": "2026-11-25T15:43:50.718Z",
+      "weeklyDownloads": 11270,
+      "publishTime": "2026-11-29T08:11:09.811Z",
       "maintainer": "yutao_li",
       "bundle": true
     },
@@ -652,7 +688,7 @@
       "name": "dsh-config-manager",
       "version": "0.12.0",
       "license": null,
-      "weeklyDownloads": 4974,
+      "weeklyDownloads": 4408,
       "publishTime": "2026-11-21T22:08:05.385Z",
       "maintainer": null,
       "bundle": true
@@ -661,17 +697,17 @@
       "name": "dsh-config-sync-plugin",
       "version": "0.4.27",
       "license": "MIT",
-      "weeklyDownloads": 8012,
+      "weeklyDownloads": 8883,
       "publishTime": "2026-11-28T09:44:23.307Z",
       "maintainer": "qcwygm",
       "bundle": true
     },
     {
       "name": "dsh-connect-trae",
-      "version": "4.19.3",
+      "version": "4.19.4",
       "license": "MIT",
-      "weeklyDownloads": 6390,
-      "publishTime": "2026-11-26T13:55:34.841Z",
+      "weeklyDownloads": 7017,
+      "publishTime": "2026-11-29T08:29:56.328Z",
       "maintainer": "dmh2002",
       "bundle": true
     },
@@ -688,7 +724,7 @@
       "name": "dsh-context",
       "version": "0.88.0",
       "license": "Apache-2.0",
-      "weeklyDownloads": 108745,
+      "weeklyDownloads": 106193,
       "publishTime": "2026-11-28T01:45:34.031Z",
       "maintainer": "bowenliang123",
       "bundle": true
@@ -704,10 +740,10 @@
     },
     {
       "name": "dsh-cost-meter",
-      "version": "1.9.97",
+      "version": "1.9.98",
       "license": "MIT",
-      "weeklyDownloads": 41580,
-      "publishTime": "2026-11-28T15:49:27.635Z",
+      "weeklyDownloads": 41239,
+      "publishTime": "2026-11-29T10:45:58.469Z",
       "maintainer": "smallsun",
       "bundle": true
     },
@@ -731,28 +767,28 @@
     },
     {
       "name": "dsh-deep-ptc-mode",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "license": "MIT",
-      "weeklyDownloads": 6044,
-      "publishTime": "2026-11-27T17:40:14.461Z",
+      "weeklyDownloads": 6561,
+      "publishTime": "2026-11-29T04:23:32.721Z",
       "maintainer": "banacheros",
       "bundle": true
     },
     {
       "name": "dsh-drawai",
       "version": "0.4.10",
-      "license": "MIT",
-      "weeklyDownloads": 6044,
+      "license": null,
+      "weeklyDownloads": 5324,
       "publishTime": "2026-11-23T16:49:33.540Z",
-      "maintainer": "fourzkw",
+      "maintainer": null,
       "bundle": true
     },
     {
       "name": "dsh-dream-skin",
-      "version": "11.16.0",
+      "version": "11.29.0",
       "license": null,
-      "weeklyDownloads": 3329,
-      "publishTime": "2026-11-16T02:26:07.790Z",
+      "weeklyDownloads": 3156,
+      "publishTime": "2026-11-29T08:29:15.987Z",
       "maintainer": null,
       "bundle": true
     },
@@ -760,7 +796,7 @@
       "name": "dsh-email",
       "version": "1.0.1",
       "license": null,
-      "weeklyDownloads": 5111,
+      "weeklyDownloads": 5124,
       "publishTime": "2026-11-28T12:44:03.717Z",
       "maintainer": null,
       "bundle": true
@@ -769,7 +805,7 @@
       "name": "dsh-feiyu-mood",
       "version": "0.9.6",
       "license": null,
-      "weeklyDownloads": 3132,
+      "weeklyDownloads": 2979,
       "publishTime": "2026-11-17T08:49:38.486Z",
       "maintainer": null,
       "bundle": true
@@ -778,7 +814,7 @@
       "name": "dsh-ffmpeg",
       "version": "0.7.22",
       "license": null,
-      "weeklyDownloads": 4088,
+      "weeklyDownloads": 3978,
       "publishTime": "2026-11-28T12:31:55.856Z",
       "maintainer": null,
       "bundle": true
@@ -787,7 +823,7 @@
       "name": "dsh-fireworks",
       "version": "0.0.1",
       "license": "MIT",
-      "weeklyDownloads": 7452,
+      "weeklyDownloads": 7461,
       "publishTime": "2026-08-19T07:40:50.638Z",
       "maintainer": "dushaobindoudou",
       "bundle": false
@@ -803,10 +839,10 @@
     },
     {
       "name": "dsh-fish-soul",
-      "version": "0.19.10",
+      "version": "0.19.13",
       "license": "MIT",
-      "weeklyDownloads": 7462,
-      "publishTime": "2026-11-28T16:33:02.508Z",
+      "weeklyDownloads": 7286,
+      "publishTime": "2026-11-29T13:04:02.324Z",
       "maintainer": "wantw",
       "bundle": true
     },
@@ -814,7 +850,7 @@
       "name": "dsh-folia",
       "version": "1.3.1",
       "license": null,
-      "weeklyDownloads": 3512,
+      "weeklyDownloads": 3980,
       "publishTime": "2026-11-28T08:51:55.371Z",
       "maintainer": null,
       "bundle": true
@@ -859,16 +895,25 @@
       "name": "dsh-guizang-design",
       "version": "0.1.4",
       "license": null,
-      "weeklyDownloads": 4977,
+      "weeklyDownloads": 4881,
       "publishTime": "2026-11-05T08:06:41.964Z",
       "maintainer": null,
+      "bundle": true
+    },
+    {
+      "name": "dsh-harness-toolbox",
+      "version": "3.10.0",
+      "license": "GPL-3.0-only",
+      "weeklyDownloads": 7649,
+      "publishTime": "2026-11-29T12:59:11.871Z",
+      "maintainer": "homer403340196",
       "bundle": true
     },
     {
       "name": "dsh-hyperframes",
       "version": "0.14.6",
       "license": null,
-      "weeklyDownloads": 5400,
+      "weeklyDownloads": 5368,
       "publishTime": "2026-11-28T14:14:09.775Z",
       "maintainer": null,
       "bundle": true
@@ -877,7 +922,7 @@
       "name": "dsh-icon-library",
       "version": "0.20.0",
       "license": null,
-      "weeklyDownloads": 367,
+      "weeklyDownloads": 369,
       "publishTime": "2026-11-17T11:27:33.631Z",
       "maintainer": null,
       "bundle": true
@@ -886,7 +931,7 @@
       "name": "dsh-image-gen",
       "version": "0.12.3",
       "license": "Apache-2.0",
-      "weeklyDownloads": 21682,
+      "weeklyDownloads": 21506,
       "publishTime": "2026-11-25T01:47:27.535Z",
       "maintainer": "shanliuling",
       "bundle": true
@@ -895,7 +940,7 @@
       "name": "dsh-live-compact",
       "version": "1.1.14",
       "license": null,
-      "weeklyDownloads": 2237,
+      "weeklyDownloads": 2209,
       "publishTime": "2026-11-26T01:34:34.769Z",
       "maintainer": null,
       "bundle": true
@@ -913,7 +958,7 @@
       "name": "dsh-loci",
       "version": "7.2.1",
       "license": null,
-      "weeklyDownloads": 1679,
+      "weeklyDownloads": 1391,
       "publishTime": "2026-11-18T05:03:23.802Z",
       "maintainer": null,
       "bundle": true
@@ -922,7 +967,7 @@
       "name": "dsh-m",
       "version": "0.12.27",
       "license": "MIT",
-      "weeklyDownloads": 7432,
+      "weeklyDownloads": 7261,
       "publishTime": "2026-11-28T01:32:19.616Z",
       "maintainer": "iasiv5",
       "bundle": true
@@ -947,10 +992,10 @@
     },
     {
       "name": "dsh-mcp-connector",
-      "version": "0.2.123",
+      "version": "0.2.124",
       "license": "MIT",
-      "weeklyDownloads": 12410,
-      "publishTime": "2026-11-28T15:56:17.761Z",
+      "weeklyDownloads": 12305,
+      "publishTime": "2026-11-29T07:23:32.859Z",
       "maintainer": "duhu2000",
       "bundle": true
     },
@@ -985,7 +1030,7 @@
       "name": "dsh-memory-nebula",
       "version": "1.11.76",
       "license": null,
-      "weeklyDownloads": 1133,
+      "weeklyDownloads": 1143,
       "publishTime": "2026-11-19T15:02:01.934Z",
       "maintainer": null,
       "bundle": true
@@ -994,7 +1039,7 @@
       "name": "dsh-mnemon",
       "version": "0.5.56",
       "license": "MIT",
-      "weeklyDownloads": 40408,
+      "weeklyDownloads": 37479,
       "publishTime": "2026-11-26T18:38:26.621Z",
       "maintainer": "grivn",
       "bundle": true
@@ -1003,26 +1048,26 @@
       "name": "dsh-mobile",
       "version": "0.9.3",
       "license": "Apache-2.0",
-      "weeklyDownloads": 8364,
+      "weeklyDownloads": 8495,
       "publishTime": "2026-11-28T08:47:27.324Z",
       "maintainer": "saya-ch",
       "bundle": true
     },
     {
       "name": "dsh-mobile-plugin",
-      "version": "0.5.139",
+      "version": "0.5.143",
       "license": "MIT",
-      "weeklyDownloads": 281332,
-      "publishTime": "2026-11-28T19:13:48.511Z",
+      "weeklyDownloads": 314648,
+      "publishTime": "2026-11-29T12:47:48.738Z",
       "maintainer": "wnluo",
       "bundle": true
     },
     {
       "name": "dsh-music-panel",
-      "version": "0.48.0",
+      "version": "0.49.0",
       "license": null,
-      "weeklyDownloads": 5579,
-      "publishTime": "2026-11-28T16:58:32.371Z",
+      "weeklyDownloads": 5946,
+      "publishTime": "2026-11-29T11:38:45.765Z",
       "maintainer": null,
       "bundle": true
     },
@@ -1030,7 +1075,7 @@
       "name": "dsh-notify-me",
       "version": "1.28.3",
       "license": "MIT",
-      "weeklyDownloads": 10024,
+      "weeklyDownloads": 9991,
       "publishTime": "2026-11-28T15:49:19.869Z",
       "maintainer": "chromoany",
       "bundle": true
@@ -1039,7 +1084,7 @@
       "name": "dsh-onebot-qq",
       "version": "0.11.2",
       "license": null,
-      "weeklyDownloads": 5223,
+      "weeklyDownloads": 4929,
       "publishTime": "2026-11-27T16:56:41.537Z",
       "maintainer": null,
       "bundle": true
@@ -1048,7 +1093,7 @@
       "name": "dsh-ops",
       "version": "0.5.7",
       "license": "MIT",
-      "weeklyDownloads": 31948,
+      "weeklyDownloads": 33117,
       "publishTime": "2026-11-27T08:02:19.338Z",
       "maintainer": "autofx",
       "bundle": true
@@ -1057,7 +1102,7 @@
       "name": "dsh-paste-dock",
       "version": "0.2.0",
       "license": "MIT",
-      "weeklyDownloads": 10611,
+      "weeklyDownloads": 11622,
       "publishTime": "2026-11-28T08:25:34.146Z",
       "maintainer": "drscrewdriver",
       "bundle": true
@@ -1075,7 +1120,7 @@
       "name": "dsh-pdf-mineru",
       "version": "0.2.5",
       "license": null,
-      "weeklyDownloads": 2643,
+      "weeklyDownloads": 1588,
       "publishTime": "2026-11-28T09:12:26.869Z",
       "maintainer": null,
       "bundle": true
@@ -1093,7 +1138,7 @@
       "name": "dsh-pet",
       "version": "0.4.9",
       "license": "MIT",
-      "weeklyDownloads": 47510,
+      "weeklyDownloads": 45140,
       "publishTime": "2026-11-14T12:31:15.561Z",
       "maintainer": "pc2005-cloud",
       "bundle": true
@@ -1109,20 +1154,11 @@
     },
     {
       "name": "dsh-plugin-catalog",
-      "version": "2026.1128.28846",
+      "version": "2026.1129.29323",
       "license": "CC0-1.0",
-      "weeklyDownloads": 85984,
-      "publishTime": "2026-11-28T06:36:20.326Z",
+      "weeklyDownloads": 81409,
+      "publishTime": "2026-11-29T06:54:52.610Z",
       "maintainer": "fkysly",
-      "bundle": false
-    },
-    {
-      "name": "dsh-plugin-core",
-      "version": "0.46.11",
-      "license": "MIT",
-      "weeklyDownloads": 5997,
-      "publishTime": "2026-11-25T09:12:44.171Z",
-      "maintainer": "guojia",
       "bundle": false
     },
     {
@@ -1137,18 +1173,18 @@
     {
       "name": "dsh-plugin-health",
       "version": "3.3.0",
-      "license": "MIT",
-      "weeklyDownloads": 8900,
+      "license": null,
+      "weeklyDownloads": 2504,
       "publishTime": "2026-11-19T04:17:37.230Z",
-      "maintainer": "easonmws",
+      "maintainer": null,
       "bundle": true
     },
     {
       "name": "dsh-plugin-image-workbench",
-      "version": "1.1.130",
+      "version": "1.1.135",
       "license": null,
-      "weeklyDownloads": 1636,
-      "publishTime": "2026-11-28T17:27:44.528Z",
+      "weeklyDownloads": 3257,
+      "publishTime": "2026-11-29T08:56:57.305Z",
       "maintainer": null,
       "bundle": true
     },
@@ -1163,19 +1199,19 @@
     },
     {
       "name": "dsh-plugin-opc",
-      "version": "0.1.75",
+      "version": "0.1.76",
       "license": null,
-      "weeklyDownloads": 6867,
-      "publishTime": "2026-11-28T16:28:07.854Z",
-      "maintainer": "tokendance-os",
+      "weeklyDownloads": 5742,
+      "publishTime": "2026-11-29T08:00:48.416Z",
+      "maintainer": null,
       "bundle": true
     },
     {
       "name": "dsh-plugin-updates",
-      "version": "2026.1128.28846",
+      "version": "2026.1129.29323",
       "license": "CC0-1.0",
-      "weeklyDownloads": 10271,
-      "publishTime": "2026-11-28T06:55:06.890Z",
+      "weeklyDownloads": 9949,
+      "publishTime": "2026-11-29T06:54:30.613Z",
       "maintainer": "fkysly",
       "bundle": false
     },
@@ -1192,7 +1228,7 @@
       "name": "dsh-plugin-wallpaper-engine-pet-link",
       "version": "1.4.3",
       "license": "MIT",
-      "weeklyDownloads": 21705,
+      "weeklyDownloads": 18992,
       "publishTime": "2026-11-18T16:53:55.870Z",
       "maintainer": "chensyovo",
       "bundle": true
@@ -1217,10 +1253,10 @@
     },
     {
       "name": "dsh-preset-doctor",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "license": "MIT",
-      "weeklyDownloads": 9448,
-      "publishTime": "2026-11-19T15:35:50.031Z",
+      "weeklyDownloads": 8308,
+      "publishTime": "2026-11-29T06:45:32.228Z",
       "maintainer": "drscrewdriver",
       "bundle": true
     },
@@ -1244,19 +1280,19 @@
     },
     {
       "name": "dsh-reminder-notify",
-      "version": "0.38.0",
+      "version": "0.38.1",
       "license": "MIT",
-      "weeklyDownloads": 10736,
-      "publishTime": "2026-11-24T23:22:18.498Z",
+      "weeklyDownloads": 8215,
+      "publishTime": "2026-11-29T04:58:27.659Z",
       "maintainer": "jiangshuaiye1123",
       "bundle": true
     },
     {
       "name": "dsh-remote",
-      "version": "1.6.0",
+      "version": "1.6.3",
       "license": "MIT",
-      "weeklyDownloads": 137028,
-      "publishTime": "2026-11-28T13:33:34.369Z",
+      "weeklyDownloads": 148499,
+      "publishTime": "2026-11-29T07:47:27.353Z",
       "maintainer": "flymysql",
       "bundle": true
     },
@@ -1264,7 +1300,7 @@
       "name": "dsh-remote-control-plugin",
       "version": "0.7.68",
       "license": null,
-      "weeklyDownloads": 826,
+      "weeklyDownloads": 798,
       "publishTime": "2026-11-19T22:49:29.038Z",
       "maintainer": null,
       "bundle": true
@@ -1273,7 +1309,7 @@
       "name": "dsh-remotion",
       "version": "0.13.6",
       "license": null,
-      "weeklyDownloads": 5740,
+      "weeklyDownloads": 5602,
       "publishTime": "2026-11-28T14:14:47.279Z",
       "maintainer": null,
       "bundle": true
@@ -1282,7 +1318,7 @@
       "name": "dsh-rewind-plugin",
       "version": "0.25.0",
       "license": "MIT",
-      "weeklyDownloads": 14399,
+      "weeklyDownloads": 12874,
       "publishTime": "2026-11-28T15:14:38.068Z",
       "maintainer": "sirilee",
       "bundle": true
@@ -1309,7 +1345,7 @@
       "name": "dsh-session-manager",
       "version": "0.7.12",
       "license": null,
-      "weeklyDownloads": 5117,
+      "weeklyDownloads": 4746,
       "publishTime": "2026-11-26T06:08:09.898Z",
       "maintainer": null,
       "bundle": true
@@ -1318,7 +1354,7 @@
       "name": "dsh-session-superagent",
       "version": "2.0.2",
       "license": null,
-      "weeklyDownloads": 2420,
+      "weeklyDownloads": 2635,
       "publishTime": "2026-11-26T00:02:50.642Z",
       "maintainer": null,
       "bundle": true
@@ -1327,17 +1363,17 @@
       "name": "dsh-sidebar-fold",
       "version": "0.1.21",
       "license": "MIT",
-      "weeklyDownloads": 10221,
+      "weeklyDownloads": 9935,
       "publishTime": "2026-11-27T08:16:22.003Z",
       "maintainer": "drscrewdriver",
       "bundle": true
     },
     {
       "name": "dsh-skill-mcp-market",
-      "version": "0.5.195",
+      "version": "0.5.199",
       "license": "MIT",
-      "weeklyDownloads": 14633,
-      "publishTime": "2026-11-28T23:22:41.362Z",
+      "weeklyDownloads": 14407,
+      "publishTime": "2026-11-29T12:27:04.165Z",
       "maintainer": "kuailexiaozixin",
       "bundle": true
     },
@@ -1345,7 +1381,7 @@
       "name": "dsh-soul-md",
       "version": "0.12.6",
       "license": null,
-      "weeklyDownloads": 4203,
+      "weeklyDownloads": 4092,
       "publishTime": "2026-11-26T15:08:59.432Z",
       "maintainer": null,
       "bundle": true
@@ -1361,10 +1397,10 @@
     },
     {
       "name": "dsh-talk-map",
-      "version": "0.8.25",
+      "version": "0.8.28",
       "license": "MIT",
-      "weeklyDownloads": 13677,
-      "publishTime": "2026-11-28T10:16:16.509Z",
+      "weeklyDownloads": 14402,
+      "publishTime": "2026-11-29T13:36:04.902Z",
       "maintainer": "da0.mine",
       "bundle": true
     },
@@ -1372,7 +1408,7 @@
       "name": "dsh-tidy-display",
       "version": "0.9.0",
       "license": "MIT",
-      "weeklyDownloads": 21945,
+      "weeklyDownloads": 22518,
       "publishTime": "2026-11-28T09:06:34.204Z",
       "maintainer": "drscrewdriver",
       "bundle": true
@@ -1381,7 +1417,7 @@
       "name": "dsh-token-diet",
       "version": "0.1.0",
       "license": null,
-      "weeklyDownloads": 3439,
+      "weeklyDownloads": 3221,
       "publishTime": "2026-10-24T05:36:09.426Z",
       "maintainer": null,
       "bundle": true
@@ -1399,7 +1435,7 @@
       "name": "dsh-trust-check",
       "version": "0.2.8",
       "license": "MIT",
-      "weeklyDownloads": 9210,
+      "weeklyDownloads": 8931,
       "publishTime": "2026-11-27T15:11:40.549Z",
       "maintainer": "regulus14",
       "bundle": true
@@ -1408,7 +1444,7 @@
       "name": "dsh-tts-bridge",
       "version": "1.3.4",
       "license": null,
-      "weeklyDownloads": 1327,
+      "weeklyDownloads": 1253,
       "publishTime": "2026-11-17T06:22:43.495Z",
       "maintainer": null,
       "bundle": true
@@ -1417,7 +1453,7 @@
       "name": "dsh-union-search",
       "version": "0.19.1",
       "license": "MIT",
-      "weeklyDownloads": 17989,
+      "weeklyDownloads": 20073,
       "publishTime": "2026-11-28T15:09:02.230Z",
       "maintainer": "drscrewdriver",
       "bundle": true
@@ -1426,7 +1462,7 @@
       "name": "dsh-univer-office",
       "version": "0.6.2",
       "license": "Apache-2.0",
-      "weeklyDownloads": 19754,
+      "weeklyDownloads": 20234,
       "publishTime": "2026-11-26T13:54:05.772Z",
       "maintainer": "jikkai",
       "bundle": true
@@ -1453,25 +1489,16 @@
       "name": "dsh-vision-router",
       "version": "3.5.0",
       "license": "MIT",
-      "weeklyDownloads": 12309,
+      "weeklyDownloads": 12220,
       "publishTime": "2026-11-28T02:01:18.853Z",
       "maintainer": "ysr182",
-      "bundle": true
-    },
-    {
-      "name": "dsh-visualization",
-      "version": "0.1.72",
-      "license": "PolyForm-Noncommercial-1.0.0",
-      "weeklyDownloads": 5893,
-      "publishTime": "2026-11-25T04:43:18.475Z",
-      "maintainer": "peilopeilo",
       "bundle": true
     },
     {
       "name": "dsh-voice",
       "version": "0.11.5",
       "license": null,
-      "weeklyDownloads": 3645,
+      "weeklyDownloads": 3405,
       "publishTime": "2026-11-28T12:32:31.819Z",
       "maintainer": null,
       "bundle": true
@@ -1489,17 +1516,17 @@
       "name": "dsh-whale-widget",
       "version": "0.4.2",
       "license": "MIT",
-      "weeklyDownloads": 33627,
+      "weeklyDownloads": 32779,
       "publishTime": "2026-10-11T12:27:12.426Z",
       "maintainer": "meteornox",
       "bundle": true
     },
     {
       "name": "dsh-windows-mcp",
-      "version": "0.2.13",
+      "version": "0.2.14",
       "license": "MIT",
-      "weeklyDownloads": 122222,
-      "publishTime": "2026-11-26T12:35:37.083Z",
+      "weeklyDownloads": 18092,
+      "publishTime": "2026-11-29T05:27:33.653Z",
       "maintainer": "hellonpm1212",
       "bundle": true
     },
@@ -1507,7 +1534,7 @@
       "name": "dsh-windows-parallel-mcp",
       "version": "0.8.2",
       "license": "MIT",
-      "weeklyDownloads": 13866,
+      "weeklyDownloads": 16226,
       "publishTime": "2026-11-24T04:59:02.972Z",
       "maintainer": "drscrewdriver",
       "bundle": true
@@ -1523,19 +1550,28 @@
     },
     {
       "name": "dsh-youtulh-workbench",
-      "version": "0.16.13",
+      "version": "0.16.22",
       "license": "MIT",
-      "weeklyDownloads": 43185,
-      "publishTime": "2026-11-28T18:02:34.631Z",
+      "weeklyDownloads": 47247,
+      "publishTime": "2026-11-29T11:49:58.454Z",
       "maintainer": "youtulh",
       "bundle": true
     },
     {
-      "name": "dshmarket",
-      "version": "1.85.0",
+      "name": "dsh-zhuoer-theme",
+      "version": "0.7.4",
       "license": "MIT",
-      "weeklyDownloads": 265184,
-      "publishTime": "2026-11-27T16:53:22.407Z",
+      "weeklyDownloads": 6316,
+      "publishTime": "2026-11-29T12:52:31.514Z",
+      "maintainer": "zhuoerbufan",
+      "bundle": true
+    },
+    {
+      "name": "dshmarket",
+      "version": "1.85.1",
+      "license": "MIT",
+      "weeklyDownloads": 245880,
+      "publishTime": "2026-11-29T05:41:47.123Z",
       "maintainer": "fkysly",
       "bundle": true
     },
@@ -1552,7 +1588,7 @@
       "name": "memory-eternal",
       "version": "0.49.11",
       "license": null,
-      "weeklyDownloads": 1344,
+      "weeklyDownloads": 1286,
       "publishTime": "2026-11-16T14:20:38.373Z",
       "maintainer": null,
       "bundle": true
@@ -1561,7 +1597,7 @@
       "name": "meow-memory",
       "version": "0.33.3",
       "license": null,
-      "weeklyDownloads": 4547,
+      "weeklyDownloads": 4557,
       "publishTime": "2026-11-24T11:30:24.357Z",
       "maintainer": null,
       "bundle": true

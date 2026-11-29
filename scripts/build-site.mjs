@@ -23,11 +23,14 @@ const ROOT = dirname(dirname(fileURLToPath(import.meta.url)))
 const SITE = join(ROOT, 'site')
 const BUILT_AT = new Date()
 const DSH_VERSION = '0.2.2-rc.3'
-const SITE_URL = 'https://qianmokillstar.github.io/dsh-plugins'
+// 站点根地址：换部署平台时用环境变量覆盖，例如 SITE_URL=https://xxx.netlify.app node scripts/build-site.mjs
+const SITE_URL = (process.env.SITE_URL ?? 'https://qianmokillstar.github.io/dsh-plugins').replace(/\/$/, '')
+// 反馈入口：本站自带的反馈页（Netlify Forms）。原来指向 GitHub Discussions，
+// 迁移到 Netlify 后不再依赖 GitHub。
 const DISCUSSIONS = {
-  home: 'https://github.com/qianmokillstar/dsh-plugins/discussions',
-  correction: 'https://github.com/qianmokillstar/dsh-plugins/discussions/2',
-  sceneIdeas: 'https://github.com/qianmokillstar/dsh-plugins/discussions/3',
+  home: 'feedback.html',
+  correction: 'feedback.html#correction',
+  sceneIdeas: 'feedback.html#scene',
 }
 
 const CATEGORY_TITLES = {
@@ -608,7 +611,8 @@ const APP_JS = `(function () {
 
 const LOGO = `<svg viewBox="0 0 40 40" role="img" aria-label="DSH 插件站"><rect x="2.5" y="2.5" width="35" height="35" rx="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M13 14h9.5a6 6 0 0 1 0 12H13z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="28.5" cy="13.5" r="2.2" fill="currentColor"/></svg>`
 
-function shell({ title, description, body, base = '', nav = true }) {
+function shell({ title, description, body, base = '', nav = true, page = '' }) {
+  const canonicalUrl = `${SITE_URL}/${page}`
   return `<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -616,6 +620,8 @@ function shell({ title, description, body, base = '', nav = true }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}">
+<link rel="canonical" href="${canonicalUrl}">
+  <meta name="site-origin" content="${SITE_URL}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DSH 插件站（非官方·第三方）">
 <meta property="og:title" content="${escapeHtml(title)}">
@@ -640,6 +646,23 @@ ${body}
 </footer>
 </div>
 <script src="${base}assets/app.js"></script>
+<script>
+/* 可复制片段按当前域名重写：换部署域名后，作者复制到的徽章/引用地址自动正确 */
+(function () {
+  var meta = document.querySelector('meta[name="site-origin"]');
+  var current = location.origin;
+  var from = meta ? meta.content.replace(/\/$/, '') : null;
+  var codes = document.querySelectorAll('code.snippet, code[data-origin]');
+  if (!from) return;
+  Array.prototype.forEach.call(codes, function (el) {
+    el.textContent = el.textContent.split(from).join(current);
+  });
+  /* 同时把纯文本里出现的旧域名替换掉（data.html 的示例代码块） */
+  Array.prototype.forEach.call(document.querySelectorAll('pre code'), function (el) {
+    if (el.textContent.indexOf(from) >= 0) el.textContent = el.textContent.split(from).join(current);
+  });
+})();
+</script>
 </body>
 </html>
 `
@@ -770,7 +793,7 @@ for (const entry of entries) {
   <h2>怎么把它变成"有判断"的条目</h2>
   <p>装一次、跑一次，然后把"适合谁 / 解决什么 / 风险点 / 替代品"四问发给本站（见 <a href="../submit.html">提交插件</a>）。我们会核对后写进短评。</p>
 </div>`
-  detailPages.set(entry.slug, shell({ title: `${entry.title} · DSH 插件站`, description: entry.summary, body, base: '../' }))
+  detailPages.set(entry.slug, shell({ title: `${entry.title} · DSH 插件站`, description: entry.summary, body, base: '../', page: `p/${entry.slug}.html` }))
 }
 
 // ---------- 更新日志 ----------
@@ -927,7 +950,7 @@ const takedownBody = `<div class="page">
   <p class="disclaimer-strip" style="margin-bottom:18px">收到有效投诉后，本站<b>先下架、再核实</b>，不为收录数量拖延。</p>
 
   <h2>怎么提</h2>
-  <p>在仓库提一个 Issue：<a href="https://github.com/qianmokillstar/dsh-plugins/issues/new" target="_blank" rel="noreferrer noopener">新建 Issue</a>，标题以 <code>[下架]</code> 或 <code>[侵权]</code> 开头。</p>
+  <p>填一下<b>反馈表单</b>：<a href="feedback.html">打开反馈</a>，标题以 <code>[下架]</code> 或 <code>[侵权]</code> 开头。</p>
 
   <h2>需要提供什么</h2>
   <ul>
@@ -972,7 +995,7 @@ const disclaimerBody = `<div class="page">
   </ul>
 
   <h2>变更记录</h2>
-  <p>判断更新、纠正与下架都通过仓库提交记录留痕：<a href="https://github.com/qianmokillstar/dsh-plugins/commits/main" target="_blank" rel="noreferrer noopener">查看提交历史</a>。</p>
+  <p>判断更新、纠正与下架都会写进<a href="changelog.html">更新日志</a>，便于回溯。</p>
 </div>`
 
 const privacyBody = `<div class="page">
@@ -996,7 +1019,7 @@ const privacyBody = `<div class="page">
   <p>维护者的本机保留 README 原文副本用于事实核对，已通过 <code>.gitignore</code> 排除，不会出现在公开仓库里。</p>
 
   <h2>联系</h2>
-  <p>数据纠错、隐私相关请求：<a href="https://github.com/qianmokillstar/dsh-plugins/issues/new" target="_blank" rel="noreferrer noopener">提 Issue</a>。</p>
+  <p>数据纠错、隐私相关请求：<a href="feedback.html">打开反馈</a>。</p>
 </div>`
 
 const scenes = [
@@ -1252,7 +1275,7 @@ const verificationsBody = `<div class="page">
 const risksBody = `<div class="page">
   <h1>风险公告</h1>
   <p>这里列的是<b>装不上、装坏了、或者不建议直接装</b>的插件。负面信息同样要留痕——对读者比"又多一个能装的"更有用。</p>
-  <p class="notice">依据：${escapeHtml(riskData?.basis ?? 'README 原文、npm registry 元数据与真机安装结果')}。发现新问题欢迎 <a href="https://github.com/qianmokillstar/dsh-plugins/issues/new" target="_blank" rel="noreferrer noopener">提 Issue</a>。</p>
+  <p class="notice">依据：${escapeHtml(riskData?.basis ?? 'README 原文、npm registry 元数据与真机安装结果')}。发现新问题欢迎 <a href="feedback.html">发反馈</a>。</p>
   <div class="changelog">
     ${(riskData?.items ?? []).map((item) => `<section>
       <h2><code>${escapeHtml(item.name)}</code></h2>
@@ -1849,7 +1872,75 @@ const dataBody = `<div class="page">
   <div class="notice">发现数据错误？<a href="${DISCUSSIONS.correction}" target="_blank" rel="noreferrer noopener">去讨论区纠正</a>；作者要求下架见<a href="takedown.html">下架与投诉</a>。</div>
 </div>`
 
+const notFoundBody = `<div class="page">
+  <h1>404 · 这个页面不存在</h1>
+  <p>可能是链接过期，或者插件已被下架。</p>
+  <p>试试这些入口：</p>
+  <ul>
+    <li><a href="index.html">插件目录</a>（搜索 300+ 个插件）</li>
+    <li><a href="rp.html">养鱼选型速查</a></li>
+    <li><a href="fix.html">装不上？先在这里查</a></li>
+    <li><a href="verifications.html">核验记录</a></li>
+  </ul>
+  <p style="font-size:13px;color:var(--ink-muted)">DSH 插件站 · 非官方第三方 · 与 DeepSeek / DSH 官方无关联</p>
+</div>`
+
+const feedbackBody = `<div class="page">
+  <h1>反馈</h1>
+  <p>核验纠错、数据问题、下架请求都走这里。<b>不需要 GitHub 账号</b>。</p>
+
+  <h2 id="correction">核验纠错</h2>
+  <p>哪条判断不准、哪个插件装不上、版本变了结论失效——写清楚现象，能复现的优先处理。</p>
+
+  <form name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="display:grid;gap:12px;margin:18px 0">
+    <input type="hidden" name="form-name" value="feedback">
+    <p style="display:none"><label>别填这里：<input name="bot-field"></label></p>
+
+    <label>类型
+      <select name="kind" required style="display:block;width:100%;margin-top:6px;padding:8px">
+        <option value="核验纠错">核验纠错（判断不准 / 装不上）</option>
+        <option value="数据错误">数据错误（版本、许可证、链接）</option>
+        <option value="施工图建议" id="scene">施工图建议（想要哪个场景）</option>
+        <option value="插件推荐">推荐插件</option>
+        <option value="下架请求">下架请求（作者本人 / 版权方）</option>
+      </select>
+    </label>
+
+    <label>插件名
+      <input name="plugin" placeholder="例如 dsh-mnemon" style="display:block;width:100%;margin-top:6px;padding:8px">
+    </label>
+
+    <label>版本信息
+      <input name="version" placeholder="插件版本 / 你的 DSH 版本，例如 0.5.54 / 0.2.2-rc.3" style="display:block;width:100%;margin-top:6px;padding:8px">
+    </label>
+
+    <label>具体情况（必填）
+      <textarea name="detail" rows="6" required placeholder="现象、报错原文、复现步骤，或希望补充的场景" style="display:block;width:100%;margin-top:6px;padding:8px"></textarea>
+    </label>
+
+    <label>联系方式（可选，方便回复你）
+      <input name="contact" placeholder="邮箱或其它联系方式" style="display:block;width:100%;margin-top:6px;padding:8px">
+    </label>
+
+    <button type="submit" style="justify-self:start;padding:10px 18px;border-radius:8px;border:1px solid var(--line);background:var(--accent,#2563eb);color:#fff;cursor:pointer">提交</button>
+  </form>
+
+  <h2>下架与投诉</h2>
+  <p>作者或版权方要求下架：在上面的表单里选「下架请求」，说明身份与理由。<b>先下架、再核实</b>，不为收录数量拖延。</p>
+  <p>更完整的处理规则见 <a href="takedown.html">下架与投诉</a>。</p>
+
+  <h2>本站不做什么</h2>
+  <ul>
+    <li>不卖排名、不接赞助、不收费收录</li>
+    <li>不做安全审计：风险与隐私分级都是读 README 后的判断，不是抓包或代码审计结论</li>
+    <li>不是官方站点：与 DeepSeek / DSH 官方无关联、无授权、无背书</li>
+  </ul>
+  <p style="font-size:13px;color:var(--ink-muted)">表单由 Netlify Forms 收集，会记下提交时间用于回复你；不用于其它用途。</p>
+</div>`
+
 const pageBodies = new Map([
+  ['feedback.html', { title: '反馈 · DSH 插件站', description: '核验纠错、数据问题、插件推荐与下架请求，不需要 GitHub 账号。', body: feedbackBody }],
+  ['404.html', { title: '404 · DSH 插件站', description: '页面不存在。', body: notFoundBody }],
   ['data.html', { title: '数据接口 · DSH 插件站', description: '目录索引、核验记录 schema、核验徽章：公开可用，无需申请。', body: dataBody }],
   ['badges.html', { title: '核验徽章 · DSH 插件站', description: '给插件作者的可嵌入核验徽章，一行 markdown 显示可安装性与版本状态。', body: badgesBody }],
   ['fix.html', { title: '装不上？先在这里查 · DSH 插件站', description: '按症状查 DSH 插件安装失败的原因与修法，每条都有实测证据。', body: fixBody }],
@@ -1902,6 +1993,7 @@ const jsonLd = [{
 }].map((doc) => `<script type="application/ld+json">${JSON.stringify(doc).replace(/</gu, '\\u003c')}</script>`).join('\n')
 
 await writeFile(join(SITE, 'index.html'), shell({
+  page: '',
   title: 'DSH 插件站 · 非官方第三方',
   description: '非官方第三方 DSH 插件索引：按场景给出该装什么、有什么坑。',
   body: homeBody
@@ -1909,9 +2001,9 @@ await writeFile(join(SITE, 'index.html'), shell({
     .replace('__VERIFIED_COUNT__', String(REVIEWED.length))
     .replace('__JSONLD__', jsonLd),
 }), 'utf8')
-for (const [file, def] of pageBodies) await writeFile(join(SITE, file), shell(def), 'utf8')
-await writeFile(join(SITE, 'changelog.html'), shell({ title: '更新日志 · DSH 插件站', description: '最近新增、更新与核实进度。', body: changelogBody }), 'utf8')
-await writeFile(join(SITE, 'submit.html'), shell({ title: '提交插件 · DSH 插件站', description: '推荐一个 DSH 插件，或补上它的判断信息。', body: submitBody }), 'utf8')
+for (const [file, def] of pageBodies) await writeFile(join(SITE, file), shell({ ...def, page: file }), 'utf8')
+await writeFile(join(SITE, 'changelog.html'), shell({ page: 'changelog.html', title: '更新日志 · DSH 插件站', description: '最近新增、更新与核实进度。', body: changelogBody }), 'utf8')
+await writeFile(join(SITE, 'submit.html'), shell({ page: 'submit.html', title: '提交插件 · DSH 插件站', description: '推荐一个 DSH 插件，或补上它的判断信息。', body: submitBody }), 'utf8')
 await writeFile(join(SITE, 'assets', 'style.css'), CSS, 'utf8')
 await writeFile(join(SITE, 'assets', 'app.js'), APP_JS, 'utf8')
 for (const [slug, html] of detailPages) await writeFile(join(SITE, 'p', `${slug}.html`), html, 'utf8')

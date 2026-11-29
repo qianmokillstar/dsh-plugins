@@ -1,0 +1,28 @@
+[build]
+  command = "node scripts/build-site.mjs"
+  publish = "site"
+
+# 站点是纯静态多页站点，不需要 SPA 回退；未匹配路径走 404.html（若存在）
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# 徽章 SVG 可以被任意站点引用，放开 CORS
+[[headers]]
+  for = "/badges/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Cache-Control = "public, max-age=3600"
+
+# 数据文件短缓存，方便下游及时拿到新版本
+[[headers]]
+  for = "/verifications.json"
+  [headers.values]
+    Cache-Control = "public, max-age=600"
+
+[[headers]]
+  for = "/index.json"
+  [headers.values]
+    Cache-Control = "public, max-age=600"
